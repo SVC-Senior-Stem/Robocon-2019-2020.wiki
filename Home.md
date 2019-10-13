@@ -2,7 +2,7 @@
 
 ## What is this?
 
-This is github, a way of tracking changes we make to our code,and tracking versions of the code.
+This is github, a way of tracking changes we make to our code, and tracking versions of the code.
 
 
 ## Why is this?
