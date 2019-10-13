@@ -13,5 +13,7 @@ It's super useful, and we had about 30 different repls last time, and that was a
 ## Useful Links:
 
 [Robocon Main Page](https://hr-robocon.org/)
+
 [Our Trello](https://trello.com/b/yQM7dQ4o/robocon-2019-2020)
+
 [Legacy Trello](https://trello.com/b/93tiyLYl/robocon)
